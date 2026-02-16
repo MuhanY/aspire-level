@@ -1,0 +1,19 @@
+# Data files
+*.xlsx
+*.csv
+*.rda
+*.RData
+
+# Output directories
+output/
+figures/
+
+# Image files
+*.tif
+*.tiff
+*.png
+
+# R environment
+.Rhistory
+.RData
+.Rproj.user
